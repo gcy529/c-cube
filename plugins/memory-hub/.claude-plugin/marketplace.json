@@ -1,0 +1,1 @@
+{"name":"memory-hub-local","owner":{"name":"韭菜超先生（gcy5）"},"plugins":[{"defaultEnabled":true,"description":"本地分层记忆 + 项目隔离 + 错题本闭环 + 工具前安全拦截插件（纯本地零外部 API token，内嵌 5 个技能）","name":"memory-hub","source":"./"}]}

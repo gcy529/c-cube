@@ -1,0 +1,6 @@
+# DSH Cordis bundle patch（配合 dsh plugin --profile <name> add <本目录绝对路径> 使用）
+# 全局 home 级安装请回包根执行 install.py --target dsh：会写入 $DSH_HOME/cordis.patch.yml 并带绝对路径。
+- insert:
+    - id: memory-hub
+      name: './index.js'
+      config: {}

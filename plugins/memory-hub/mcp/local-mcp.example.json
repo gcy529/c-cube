@@ -1,0 +1,1 @@
+{"mcpServers":{"memory-hub-local":{"args":["/你的绝对路径/c-cube/plugins/memory-hub/mcp/local_mcp_server.py"],"command":"python3","env":{"MEMORY_HUB_HOME":"/你的绝对路径/.memory-hub"}}}}

@@ -1,0 +1,1 @@
+{"author":{"name":"韭菜超先生（gcy5）"},"defaultEnabled":true,"description":"本地规则内容安全自查（自带词库与检测脚本、零外部 API token，独立单技能插件）","displayName":"内容安全自查（独立插件）","homepage":"https://gcy5.cn.mt","keywords":["safety","content-check","skill"],"license":"GPL-3.0","name":"ban-violence-crime","version":"0.1.0"}
